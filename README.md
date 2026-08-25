@@ -37,5 +37,5 @@ This repository contains the following deliverables:
 ### Tools Used
 
 * Microsoft Excel – Requirements Table
-* Draw.io / diagrams.net – UML Use-Case Diagram
+* Draw.io  – UML Use-Case Diagram
 * Microsoft Word – Use-Case Flow Specification
